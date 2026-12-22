@@ -1,0 +1,31 @@
+[2026-11-17 15:12:55,330] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-17 15:12:56,829] INFO: ✅ Database connection established
+[2026-11-17 15:12:56,861] INFO: ✅ Retention event created (60 minutes)
+[2026-11-17 15:12:56,950] INFO: ✅ Database connection established
+[2026-11-17 15:12:56,966] INFO: ✅ Database connection established
+[2026-11-17 15:12:56,967] INFO: ✅ Multi-threaded pipeline started
+[2026-11-17 15:12:56,971] INFO: Ensured BatchCode table exists: BatchCodeinfo_c_frame_MQTT
+[2026-11-17 15:12:56,983] INFO: Ensured table exists: event_logs_MQTT1
+[2026-11-17 15:12:57,030] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-11-17 15:12:57,164] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-11-17 15:13:02,024] ERROR: Failed to connect: timed out
+[2026-11-17 15:13:37,712] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-17 15:13:38,902] INFO: ✅ Database connection established
+[2026-11-17 15:13:38,966] INFO: ✅ Retention event created (60 minutes)
+[2026-11-17 15:13:39,254] INFO: ✅ Database connection established
+[2026-11-17 15:13:39,274] INFO: Ensured BatchCode table exists: BatchCodeinfo_c_frame_MQTT
+[2026-11-17 15:13:39,337] INFO: ✅ Database connection established
+[2026-11-17 15:13:39,339] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-11-17 15:13:39,467] INFO: Ensured table exists: event_logs_MQTT1
+[2026-11-17 15:13:39,554] INFO: ✅ Multi-threaded pipeline started
+[2026-11-17 15:13:39,922] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-11-17 15:15:54,178] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-17 15:15:54,299] INFO: ✅ Database connection established
+[2026-11-17 15:15:54,307] INFO: ✅ Retention event created (60 minutes)
+[2026-11-17 15:15:54,309] INFO: ✅ Multi-threaded pipeline started
+[2026-11-17 15:15:54,325] INFO: ✅ Database connection established
+[2026-11-17 15:15:54,327] INFO: ✅ Database connection established
+[2026-11-17 15:15:54,330] INFO: Ensured BatchCode table exists: BatchCodeinfo_c_frame_MQTT
+[2026-11-17 15:15:54,331] INFO: Ensured table exists: event_logs_MQTT1
+[2026-11-17 15:15:54,332] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-11-17 15:15:54,380] INFO: Ensured table exists: Coildata_c_frame_MQTT

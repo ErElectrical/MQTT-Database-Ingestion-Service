@@ -1,0 +1,85 @@
+[2026-11-16 11:00:43,040] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 11:00:45,414] INFO: ✅ Database connection established
+[2026-11-16 11:00:45,477] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 11:04:46,022] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 11:04:46,088] INFO: ✅ Database connection established
+[2026-11-16 11:04:46,093] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 11:39:19,559] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 11:39:19,691] INFO: ✅ Database connection established
+[2026-11-16 11:39:19,701] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 11:40:10,256] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 11:40:10,435] INFO: ✅ Database connection established
+[2026-11-16 11:40:10,440] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 11:40:53,785] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 11:40:53,899] INFO: ✅ Database connection established
+[2026-11-16 11:40:53,906] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:35:41,762] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:35:41,914] INFO: ✅ Database connection established
+[2026-11-16 12:35:41,930] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:43:04,806] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:43:04,882] INFO: ✅ Database connection established
+[2026-11-16 12:43:04,886] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:44:08,541] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:44:08,594] INFO: ✅ Database connection established
+[2026-11-16 12:44:08,601] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:47:15,923] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:47:15,982] INFO: ✅ Database connection established
+[2026-11-16 12:47:15,986] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:48:53,506] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:48:53,564] INFO: ✅ Database connection established
+[2026-11-16 12:48:53,569] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:51:01,722] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:51:01,788] INFO: ✅ Database connection established
+[2026-11-16 12:51:01,792] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 12:55:14,433] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:55:14,496] INFO: ✅ Database connection established
+[2026-11-16 12:57:01,452] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:57:01,521] INFO: ✅ Database connection established
+[2026-11-16 12:57:15,458] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:57:15,529] INFO: ✅ Database connection established
+[2026-11-16 12:58:08,705] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 12:58:08,758] INFO: ✅ Database connection established
+[2026-11-16 13:00:40,657] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 13:00:40,709] INFO: ✅ Database connection established
+[2026-11-16 13:02:49,178] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 13:02:49,272] INFO: ✅ Database connection established
+[2026-11-16 13:03:19,851] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 13:03:19,913] INFO: ✅ Database connection established
+[2026-11-16 13:04:03,914] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 13:04:03,989] INFO: ✅ Database connection established
+[2026-11-16 13:04:45,328] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 13:04:56,981] INFO: ✅ Database connection established
+[2026-11-16 14:15:12,021] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 14:15:12,392] INFO: ✅ Database connection established
+[2026-11-16 14:17:28,984] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 14:17:30,512] INFO: ✅ Database connection established
+[2026-11-16 14:21:22,476] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 14:21:22,535] INFO: ✅ Database connection established
+[2026-11-16 14:21:22,551] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 14:21:22,553] INFO: ✅ Multi-threaded pipeline started
+[2026-11-16 14:21:22,585] INFO: ✅ Database connection established
+[2026-11-16 14:21:22,585] INFO: ✅ Database connection established
+[2026-11-16 14:21:22,626] INFO: Ensured table exists: event_logs_MQTT1
+[2026-11-16 14:21:22,638] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-11-16 14:21:22,722] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-11-16 14:21:23,013] INFO: Ensured BatchCode table exists: BatchCodeinfo_c_frame_MQTT
+[2026-11-16 15:38:34,815] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 15:38:34,895] INFO: ✅ Database connection established
+[2026-11-16 15:38:34,909] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 15:38:34,929] INFO: ✅ Multi-threaded pipeline started
+[2026-11-16 15:38:34,955] INFO: ✅ Database connection established
+[2026-11-16 15:38:34,957] INFO: ✅ Database connection established
+[2026-11-16 15:38:34,989] INFO: Ensured table exists: event_logs_MQTT1
+[2026-11-16 15:38:35,180] INFO: Ensured BatchCode table exists: BatchCodeinfo_c_frame_MQTT
+[2026-11-16 15:38:35,644] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-11-16 15:38:35,787] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-11-16 15:39:46,255] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-11-16 15:39:46,308] INFO: ✅ Database connection established
+[2026-11-16 15:39:46,312] INFO: ✅ Retention event created (60 minutes)
+[2026-11-16 15:39:46,315] INFO: ✅ Multi-threaded pipeline started
+[2026-11-16 15:39:46,333] INFO: ✅ Database connection established
+[2026-11-16 15:39:46,335] INFO: ✅ Database connection established
+[2026-11-16 15:39:46,339] INFO: Ensured table exists: event_logs_MQTT1
+[2026-11-16 15:39:46,346] INFO: Ensured BatchCode table exists: BatchCodeinfo_c_frame_MQTT
+[2026-11-16 15:39:46,347] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-11-16 15:39:46,394] INFO: Ensured table exists: Coildata_c_frame_MQTT

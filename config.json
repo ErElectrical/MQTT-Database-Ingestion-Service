@@ -1,0 +1,54 @@
+{
+  "MQTT_BROKER": "127.0.0.1",
+  "MQTT_PORT": 1884,
+  "MQTT_TOPIC2": "CX7000/Status",
+
+  "DB_DSN": "MariaDBServer",
+
+  "table_coilinfo": "Coilinfo_c_frame_MQTT",
+  "table_coildata": "Coildata_c_frame_MQTT",
+  "table_event_logs": "event_logs_MQTT1",
+
+  "COILINFO_SCHEMA": {
+    "Coil_PLC": "VARCHAR(100)",
+    "shift_no": "VARCHAR(5)",
+    "coil_produced_date": "DATETIME(3)"
+  },
+
+  "COILDATA_SCHEMA": {
+    "Created_At": "DATETIME(3)",
+    "coil_id_Forg_key": "BIGINT",
+    "Direction": "TINYINT(1)",
+    "LoadStatus": "TINYINT(1)",
+    "Coil_PLC": "VARCHAR(150)",
+    "Line_Speed_PLC": "DOUBLE",
+    "SETPOINT": "DOUBLE",
+    "Thickness_Averages": "DOUBLE",
+    "opreator_Name": "VARCHAR(150)",
+    "Width": "DOUBLE",
+    "Recipe": "VARCHAR(150)",
+    "Shift_No": "VARCHAR(150)",
+    "Length_PLC": "DOUBLE",
+    "USL": "DOUBLE",
+    "LSL": "DOUBLE"
+  },
+
+  "event_logtable_schema": {
+    "events_json": "TEXT",
+    "Logged_At": "DATETIME(3)"
+  },
+
+  "SHIFTS": {
+    "A": ["06:00", "14:00"],
+    "B": ["14:00", "22:00"],
+    "C": ["22:00", "06:00"]
+  },
+
+  "DBStorage_Frequency_Seconds": 0.1,
+
+  "BATCH_INSERT_ENABLED": true,
+  "BATCH_SIZE": 50,
+  "BATCH_FLUSH_INTERVAL": 2,
+
+  "Dbretention_minutes": 60
+}

@@ -1,0 +1,242 @@
+[2026-05-02 10:51:42,483] ERROR: Failed to connect: timed out
+[2026-05-02 10:52:47,779] ERROR: Failed to connect: timed out
+[2026-05-02 10:53:52,801] ERROR: Failed to connect: timed out
+[2026-05-02 10:54:57,816] ERROR: Failed to connect: timed out
+[2026-05-02 10:56:02,831] ERROR: Failed to connect: timed out
+[2026-05-02 10:57:07,837] ERROR: Failed to connect: timed out
+[2026-05-02 10:58:12,846] ERROR: Failed to connect: timed out
+[2026-05-02 10:59:17,851] ERROR: Failed to connect: timed out
+[2026-05-02 11:00:22,868] ERROR: Failed to connect: timed out
+[2026-05-02 11:01:27,884] ERROR: Failed to connect: timed out
+[2026-05-02 11:02:32,890] ERROR: Failed to connect: timed out
+[2026-05-02 11:03:37,533] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:04:42,553] ERROR: Failed to connect: timed out
+[2026-05-02 11:05:47,568] ERROR: Failed to connect: timed out
+[2026-05-02 11:06:50,553] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:07:55,201] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:08:58,849] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:10:03,078] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:11:08,091] ERROR: Failed to connect: timed out
+[2026-05-02 11:12:13,099] ERROR: Failed to connect: timed out
+[2026-05-02 11:13:18,103] ERROR: Failed to connect: timed out
+[2026-05-02 11:14:23,110] ERROR: Failed to connect: timed out
+[2026-05-02 11:15:27,411] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:16:32,425] ERROR: Failed to connect: timed out
+[2026-05-02 11:17:37,434] ERROR: Failed to connect: timed out
+[2026-05-02 11:18:42,452] ERROR: Failed to connect: timed out
+[2026-05-02 11:19:47,464] ERROR: Failed to connect: timed out
+[2026-05-02 11:20:52,473] ERROR: Failed to connect: timed out
+[2026-05-02 11:21:57,481] ERROR: Failed to connect: timed out
+[2026-05-02 11:23:02,494] ERROR: Failed to connect: timed out
+[2026-05-02 11:24:07,503] ERROR: Failed to connect: timed out
+[2026-05-02 11:25:12,592] ERROR: Failed to connect: timed out
+[2026-05-02 11:26:17,627] ERROR: Failed to connect: timed out
+[2026-05-02 11:27:22,636] ERROR: Failed to connect: timed out
+[2026-05-02 11:28:27,652] ERROR: Failed to connect: timed out
+[2026-05-02 11:29:32,671] ERROR: Failed to connect: timed out
+[2026-05-02 11:30:37,037] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:31:42,057] ERROR: Failed to connect: timed out
+[2026-05-02 11:32:47,064] ERROR: Failed to connect: timed out
+[2026-05-02 11:33:52,073] ERROR: Failed to connect: timed out
+[2026-05-02 11:34:57,085] ERROR: Failed to connect: timed out
+[2026-05-02 11:36:02,093] ERROR: Failed to connect: timed out
+[2026-05-02 11:37:07,109] ERROR: Failed to connect: timed out
+[2026-05-02 11:38:12,114] ERROR: Failed to connect: timed out
+[2026-05-02 11:39:17,082] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:40:22,087] ERROR: Failed to connect: timed out
+[2026-05-02 11:41:24,672] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:42:29,678] ERROR: Failed to connect: timed out
+[2026-05-02 11:43:34,697] ERROR: Failed to connect: timed out
+[2026-05-02 11:44:39,708] ERROR: Failed to connect: timed out
+[2026-05-02 11:45:44,725] ERROR: Failed to connect: timed out
+[2026-05-02 11:46:49,738] ERROR: Failed to connect: timed out
+[2026-05-02 11:47:52,492] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:48:56,071] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:50:01,082] ERROR: Failed to connect: timed out
+[2026-05-02 11:51:05,427] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 11:52:10,437] ERROR: Failed to connect: timed out
+[2026-05-02 11:53:15,457] ERROR: Failed to connect: timed out
+[2026-05-02 11:54:20,474] ERROR: Failed to connect: timed out
+[2026-05-02 11:55:25,496] ERROR: Failed to connect: timed out
+[2026-05-02 11:56:30,509] ERROR: Failed to connect: timed out
+[2026-05-02 11:57:35,516] ERROR: Failed to connect: timed out
+[2026-05-02 11:58:40,523] ERROR: Failed to connect: timed out
+[2026-05-02 11:59:43,770] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:00:46,461] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:01:49,392] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:02:54,406] ERROR: Failed to connect: timed out
+[2026-05-02 12:03:59,422] ERROR: Failed to connect: timed out
+[2026-05-02 12:05:04,427] ERROR: Failed to connect: timed out
+[2026-05-02 12:06:09,431] ERROR: Failed to connect: timed out
+[2026-05-02 12:07:14,446] ERROR: Failed to connect: timed out
+[2026-05-02 12:08:17,147] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:09:22,163] ERROR: Failed to connect: timed out
+[2026-05-02 12:10:25,213] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:11:29,286] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:12:34,507] ERROR: Failed to connect: timed out
+[2026-05-02 12:13:39,529] ERROR: Failed to connect: timed out
+[2026-05-02 12:14:44,534] ERROR: Failed to connect: timed out
+[2026-05-02 12:15:47,095] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:16:49,894] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:17:52,786] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-02 12:18:57,801] ERROR: Failed to connect: timed out
+[2026-05-02 12:20:02,820] ERROR: Failed to connect: timed out
+[2026-05-02 12:21:07,873] ERROR: Failed to connect: timed out
+[2026-05-02 12:22:12,897] ERROR: Failed to connect: timed out
+[2026-05-02 12:23:17,907] ERROR: Failed to connect: timed out
+[2026-05-02 12:24:22,916] ERROR: Failed to connect: timed out
+[2026-05-02 12:25:27,932] ERROR: Failed to connect: timed out
+[2026-05-02 12:26:32,945] ERROR: Failed to connect: timed out
+[2026-05-02 12:27:37,964] ERROR: Failed to connect: timed out
+[2026-05-02 12:28:42,967] ERROR: Failed to connect: timed out
+[2026-05-02 12:29:47,982] ERROR: Failed to connect: timed out
+[2026-05-02 12:30:52,993] ERROR: Failed to connect: timed out
+[2026-05-02 12:31:58,004] ERROR: Failed to connect: timed out
+[2026-05-02 12:33:03,017] ERROR: Failed to connect: timed out
+[2026-05-02 12:34:08,023] ERROR: Failed to connect: timed out
+[2026-05-02 12:35:13,028] ERROR: Failed to connect: timed out
+[2026-05-02 12:36:18,048] ERROR: Failed to connect: timed out
+[2026-05-02 12:37:23,064] ERROR: Failed to connect: timed out
+[2026-05-02 12:38:28,088] ERROR: Failed to connect: timed out
+[2026-05-02 12:39:33,095] ERROR: Failed to connect: timed out
+[2026-05-02 12:40:38,113] ERROR: Failed to connect: timed out
+[2026-05-02 12:41:43,131] ERROR: Failed to connect: timed out
+[2026-05-02 12:42:48,150] ERROR: Failed to connect: timed out
+[2026-05-02 12:43:53,164] ERROR: Failed to connect: timed out
+[2026-05-02 12:44:58,179] ERROR: Failed to connect: timed out
+[2026-05-02 12:46:03,181] ERROR: Failed to connect: timed out
+[2026-05-02 12:47:08,329] ERROR: Failed to connect: timed out
+[2026-05-02 12:48:13,347] ERROR: Failed to connect: timed out
+[2026-05-02 12:49:18,356] ERROR: Failed to connect: timed out
+[2026-05-02 12:50:23,364] ERROR: Failed to connect: timed out
+[2026-05-02 12:51:28,376] ERROR: Failed to connect: timed out
+[2026-05-02 12:52:33,386] ERROR: Failed to connect: timed out
+[2026-05-02 12:53:38,412] ERROR: Failed to connect: timed out
+[2026-05-02 12:54:43,431] ERROR: Failed to connect: timed out
+[2026-05-02 12:55:48,443] ERROR: Failed to connect: timed out
+[2026-05-02 12:56:53,464] ERROR: Failed to connect: timed out
+[2026-05-02 12:57:58,485] ERROR: Failed to connect: timed out
+[2026-05-02 12:59:03,505] ERROR: Failed to connect: timed out
+[2026-05-02 13:00:08,515] ERROR: Failed to connect: timed out
+[2026-05-02 13:01:13,523] ERROR: Failed to connect: timed out
+[2026-05-02 13:02:18,542] ERROR: Failed to connect: timed out
+[2026-05-02 13:03:23,560] ERROR: Failed to connect: timed out
+[2026-05-02 13:04:28,571] ERROR: Failed to connect: timed out
+[2026-05-02 13:05:33,576] ERROR: Failed to connect: timed out
+[2026-05-02 13:06:38,591] ERROR: Failed to connect: timed out
+[2026-05-02 13:07:43,600] ERROR: Failed to connect: timed out
+[2026-05-02 13:08:48,611] ERROR: Failed to connect: timed out
+[2026-05-02 13:09:53,621] ERROR: Failed to connect: timed out
+[2026-05-02 13:10:58,634] ERROR: Failed to connect: timed out
+[2026-05-02 13:12:03,640] ERROR: Failed to connect: timed out
+[2026-05-02 13:13:08,645] ERROR: Failed to connect: timed out
+[2026-05-02 13:14:13,651] ERROR: Failed to connect: timed out
+[2026-05-02 13:15:18,667] ERROR: Failed to connect: timed out
+[2026-05-02 13:16:23,674] ERROR: Failed to connect: timed out
+[2026-05-02 13:17:28,680] ERROR: Failed to connect: timed out
+[2026-05-02 13:18:33,693] ERROR: Failed to connect: timed out
+[2026-05-02 13:19:38,702] ERROR: Failed to connect: timed out
+[2026-05-02 13:20:43,707] ERROR: Failed to connect: timed out
+[2026-05-02 13:21:48,720] ERROR: Failed to connect: timed out
+[2026-05-02 13:22:53,731] ERROR: Failed to connect: timed out
+[2026-05-02 13:23:58,744] ERROR: Failed to connect: timed out
+[2026-05-02 13:25:03,753] ERROR: Failed to connect: timed out
+[2026-05-02 13:26:08,762] ERROR: Failed to connect: timed out
+[2026-05-02 13:27:13,769] ERROR: Failed to connect: timed out
+[2026-05-02 13:28:18,779] ERROR: Failed to connect: timed out
+[2026-05-02 13:29:23,785] ERROR: Failed to connect: timed out
+[2026-05-02 13:30:28,801] ERROR: Failed to connect: timed out
+[2026-05-02 13:31:33,814] ERROR: Failed to connect: timed out
+[2026-05-02 13:32:38,821] ERROR: Failed to connect: timed out
+[2026-05-02 13:33:43,835] ERROR: Failed to connect: timed out
+[2026-05-02 13:34:48,847] ERROR: Failed to connect: timed out
+[2026-05-02 13:35:53,860] ERROR: Failed to connect: timed out
+[2026-05-02 13:36:58,866] ERROR: Failed to connect: timed out
+[2026-05-02 13:38:03,876] ERROR: Failed to connect: timed out
+[2026-05-02 13:39:08,891] ERROR: Failed to connect: timed out
+[2026-05-02 13:40:13,902] ERROR: Failed to connect: timed out
+[2026-05-02 13:41:18,911] ERROR: Failed to connect: timed out
+[2026-05-02 13:42:23,925] ERROR: Failed to connect: timed out
+[2026-05-02 13:43:28,938] ERROR: Failed to connect: timed out
+[2026-05-02 13:44:33,942] ERROR: Failed to connect: timed out
+[2026-05-02 13:45:38,950] ERROR: Failed to connect: timed out
+[2026-05-02 13:46:43,959] ERROR: Failed to connect: timed out
+[2026-05-02 13:47:48,974] ERROR: Failed to connect: timed out
+[2026-05-02 13:48:53,985] ERROR: Failed to connect: timed out
+[2026-05-02 13:49:58,998] ERROR: Failed to connect: timed out
+[2026-05-02 13:51:04,009] ERROR: Failed to connect: timed out
+[2026-05-02 13:52:09,020] ERROR: Failed to connect: timed out
+[2026-05-02 13:53:14,026] ERROR: Failed to connect: timed out
+[2026-05-02 13:54:19,032] ERROR: Failed to connect: timed out
+[2026-05-02 13:55:24,042] ERROR: Failed to connect: timed out
+[2026-05-02 13:56:29,048] ERROR: Failed to connect: timed out
+[2026-05-02 13:57:34,062] ERROR: Failed to connect: timed out
+[2026-05-02 13:58:39,159] ERROR: Failed to connect: timed out
+[2026-05-02 13:59:44,178] ERROR: Failed to connect: timed out
+[2026-05-02 14:00:49,193] ERROR: Failed to connect: timed out
+[2026-05-02 14:01:54,211] ERROR: Failed to connect: timed out
+[2026-05-02 14:02:59,218] ERROR: Failed to connect: timed out
+[2026-05-02 14:04:04,234] ERROR: Failed to connect: timed out
+[2026-05-02 14:05:09,240] ERROR: Failed to connect: timed out
+[2026-05-02 14:06:14,245] ERROR: Failed to connect: timed out
+[2026-05-02 14:07:19,258] ERROR: Failed to connect: timed out
+[2026-05-02 14:08:24,275] ERROR: Failed to connect: timed out
+[2026-05-02 14:09:29,310] ERROR: Failed to connect: timed out
+[2026-05-02 14:10:34,316] ERROR: Failed to connect: timed out
+[2026-05-02 14:11:39,338] ERROR: Failed to connect: timed out
+[2026-05-02 14:12:44,348] ERROR: Failed to connect: timed out
+[2026-05-02 14:13:49,354] ERROR: Failed to connect: timed out
+[2026-05-02 14:14:54,367] ERROR: Failed to connect: timed out
+[2026-05-02 14:15:59,377] ERROR: Failed to connect: timed out
+[2026-05-02 14:17:04,388] ERROR: Failed to connect: timed out
+[2026-05-02 14:18:09,456] ERROR: Failed to connect: timed out
+[2026-05-02 14:19:14,499] ERROR: Failed to connect: timed out
+[2026-05-02 14:20:19,514] ERROR: Failed to connect: timed out
+[2026-05-02 14:21:24,564] ERROR: Failed to connect: timed out
+[2026-05-02 14:22:29,571] ERROR: Failed to connect: timed out
+[2026-05-02 14:23:34,579] ERROR: Failed to connect: timed out
+[2026-05-02 14:24:39,623] ERROR: Failed to connect: timed out
+[2026-05-02 14:25:44,638] ERROR: Failed to connect: timed out
+[2026-05-02 14:26:49,650] ERROR: Failed to connect: timed out
+[2026-05-02 14:27:54,661] ERROR: Failed to connect: timed out
+[2026-05-02 14:28:55,493] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-02 14:28:55,592] INFO: ✅ Database connection established
+[2026-05-02 14:28:55,598] INFO: ✅ Retention event created (60 minutes)
+[2026-05-02 14:28:55,601] INFO: ✅ Multi-threaded pipeline started
+[2026-05-02 14:28:55,615] INFO: ✅ Database connection established
+[2026-05-02 14:28:55,615] INFO: ✅ Database connection established
+[2026-05-02 14:28:55,615] INFO: Ensured table exists: event_logs_MQTT1
+[2026-05-02 14:28:55,616] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-05-02 14:28:55,632] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-05-02 14:29:00,650] ERROR: Failed to connect: timed out
+[2026-05-02 14:32:46,690] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-02 14:32:46,851] INFO: ✅ Database connection established
+[2026-05-02 14:32:46,857] INFO: ✅ Retention event created (60 minutes)
+[2026-05-02 14:32:46,861] INFO: ✅ Multi-threaded pipeline started
+[2026-05-02 14:32:46,879] INFO: ✅ Database connection established
+[2026-05-02 14:32:46,880] INFO: ✅ Database connection established
+[2026-05-02 14:32:46,881] INFO: Ensured table exists: event_logs_MQTT1
+[2026-05-02 14:32:46,881] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-05-02 14:32:46,915] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-05-02 14:32:51,931] ERROR: Failed to connect: timed out
+[2026-05-02 14:33:30,324] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-02 14:33:30,404] INFO: ✅ Database connection established
+[2026-05-02 14:33:30,408] INFO: ✅ Retention event created (60 minutes)
+[2026-05-02 14:33:30,409] INFO: ✅ Multi-threaded pipeline started
+[2026-05-02 14:33:30,426] INFO: ✅ Database connection established
+[2026-05-02 14:33:30,426] INFO: ✅ Database connection established
+[2026-05-02 14:33:30,426] INFO: Ensured table exists: event_logs_MQTT1
+[2026-05-02 14:33:30,426] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-05-02 14:33:30,459] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-05-02 14:33:35,456] ERROR: Failed to connect: timed out
+[2026-05-02 14:34:45,522] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-02 14:34:45,565] INFO: ✅ Database connection established
+[2026-05-02 14:34:45,568] INFO: ✅ Retention event created (60 minutes)
+[2026-05-02 14:34:45,570] INFO: ✅ Multi-threaded pipeline started
+[2026-05-02 14:34:45,582] INFO: ✅ Database connection established
+[2026-05-02 14:34:45,583] INFO: ✅ Database connection established
+[2026-05-02 14:34:45,583] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-05-02 14:34:45,583] INFO: Ensured table exists: event_logs_MQTT1
+[2026-05-02 14:34:45,599] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-05-02 14:34:45,618] INFO: Connected to MQTT Broker
+[2026-05-02 14:34:45,618] INFO: Subscribed to topic: G1/Status
