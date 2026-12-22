@@ -1,0 +1,52 @@
+[2026-06-09 10:58:32,464] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-06-09 10:58:33,770] INFO: ✅ Database connection established
+[2026-06-09 10:58:33,837] INFO: ✅ Retention event created (60 minutes)
+[2026-06-09 10:58:34,013] INFO: ✅ Multi-threaded pipeline started
+[2026-06-09 10:58:34,028] INFO: ✅ Database connection established
+[2026-06-09 10:58:34,036] INFO: Ensured table exists: event_logs_MQTT1
+[2026-06-09 10:58:34,089] INFO: ✅ Database connection established
+[2026-06-09 10:58:34,096] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-06-09 10:58:34,238] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-06-09 10:58:39,185] ERROR: Failed to connect: timed out
+[2026-06-09 10:58:57,506] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-06-09 10:58:57,855] INFO: ✅ Database connection established
+[2026-06-09 10:58:57,904] INFO: ✅ Retention event created (60 minutes)
+[2026-06-09 10:58:58,023] INFO: ✅ Multi-threaded pipeline started
+[2026-06-09 10:58:58,064] INFO: ✅ Database connection established
+[2026-06-09 10:58:58,081] INFO: ✅ Database connection established
+[2026-06-09 10:58:58,082] INFO: Ensured table exists: event_logs_MQTT1
+[2026-06-09 10:58:58,110] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-06-09 10:58:58,173] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-06-09 10:59:44,278] ERROR: Failed to connect: timed out
+[2026-06-09 11:00:49,300] ERROR: Failed to connect: timed out
+[2026-06-09 11:01:54,317] ERROR: Failed to connect: timed out
+[2026-06-09 11:02:59,332] ERROR: Failed to connect: timed out
+[2026-06-09 11:04:04,349] ERROR: Failed to connect: timed out
+[2026-06-09 11:05:09,356] ERROR: Failed to connect: timed out
+[2026-06-09 11:06:14,377] ERROR: Failed to connect: timed out
+[2026-06-09 11:07:19,426] ERROR: Failed to connect: timed out
+[2026-06-09 11:08:24,441] ERROR: Failed to connect: timed out
+[2026-06-09 11:09:29,454] ERROR: Failed to connect: timed out
+[2026-06-09 11:10:34,474] ERROR: Failed to connect: timed out
+[2026-06-09 11:11:39,482] ERROR: Failed to connect: timed out
+[2026-06-09 11:12:44,492] ERROR: Failed to connect: timed out
+[2026-06-09 11:13:49,513] ERROR: Failed to connect: timed out
+[2026-06-09 11:14:54,531] ERROR: Failed to connect: timed out
+[2026-06-09 11:15:59,540] ERROR: Failed to connect: timed out
+[2026-06-09 11:17:04,551] ERROR: Failed to connect: timed out
+[2026-06-09 11:18:09,571] ERROR: Failed to connect: timed out
+[2026-06-09 11:19:14,579] ERROR: Failed to connect: timed out
+[2026-06-09 11:20:19,589] ERROR: Failed to connect: timed out
+[2026-06-09 11:21:24,609] ERROR: Failed to connect: timed out
+[2026-06-09 11:22:29,630] ERROR: Failed to connect: timed out
+[2026-06-09 11:23:34,646] ERROR: Failed to connect: timed out
+[2026-06-09 11:24:39,660] ERROR: Failed to connect: timed out
+[2026-06-09 11:25:44,677] ERROR: Failed to connect: timed out
+[2026-06-09 11:26:49,694] ERROR: Failed to connect: timed out
+[2026-06-09 11:27:54,708] ERROR: Failed to connect: timed out
+[2026-06-09 11:28:59,727] ERROR: Failed to connect: timed out
+[2026-06-09 11:30:04,733] ERROR: Failed to connect: timed out
+[2026-06-09 11:31:09,743] ERROR: Failed to connect: timed out
+[2026-06-09 11:32:14,780] ERROR: Failed to connect: timed out
+[2026-06-09 11:33:19,803] ERROR: Failed to connect: timed out
+[2026-06-09 11:34:24,819] ERROR: Failed to connect: timed out

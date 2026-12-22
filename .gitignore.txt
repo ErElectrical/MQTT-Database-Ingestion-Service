@@ -1,0 +1,71 @@
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Visual Studio extensions
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Logs
+*.log
+logs/
+[Ll]ogs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Development.json
+appsettings.Production.json
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.dump
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.swp
+*.orig
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test results
+TestResults/
+coverage/
+coverage.*
+
+# Publish output
+publish/

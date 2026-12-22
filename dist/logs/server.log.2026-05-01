@@ -1,0 +1,408 @@
+[2026-05-01 11:43:20,869] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-01 11:43:20,890] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:43:20,899] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:43:20,901] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:43:20,902] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:43:20,903] INFO: ✅ Multi-threaded pipeline started
+[2026-05-01 11:43:25,017] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:44:29,120] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:45:33,192] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:46:37,256] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:47:41,317] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:48:45,373] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:49:49,435] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:50:53,492] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:51:57,539] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:53:01,606] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:54:05,659] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:55:09,723] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:56:13,771] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:57:17,841] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 11:58:00,849] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-01 11:58:00,853] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:58:00,859] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:58:00,860] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:58:00,869] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 11:58:00,869] INFO: ✅ Multi-threaded pipeline started
+[2026-05-01 11:58:04,976] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:01:30,618] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-01 12:01:30,622] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:01:30,630] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:01:30,634] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:01:30,636] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:01:30,637] INFO: ✅ Multi-threaded pipeline started
+[2026-05-01 12:01:34,787] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:02:38,829] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:03:42,871] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:04:46,955] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:05:51,034] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:06:55,110] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:07:59,189] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:09:03,288] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:10:08,551] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:11:12,608] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:12:16,675] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:13:20,748] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:14:24,850] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:15:28,922] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:16:33,008] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:17:37,075] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:20:30,080] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-01 12:20:30,279] INFO: ✅ Database connection established
+[2026-05-01 12:20:30,316] INFO: ✅ Retention event created (60 minutes)
+[2026-05-01 12:20:30,379] INFO: ✅ Multi-threaded pipeline started
+[2026-05-01 12:20:30,389] INFO: ✅ Database connection established
+[2026-05-01 12:20:30,402] INFO: ✅ Database connection established
+[2026-05-01 12:20:30,415] INFO: ✅ Database connection established
+[2026-05-01 12:20:35,404] ERROR: Failed to connect: timed out
+[2026-05-01 12:21:40,417] ERROR: Failed to connect: timed out
+[2026-05-01 12:22:45,430] ERROR: Failed to connect: timed out
+[2026-05-01 12:23:50,443] ERROR: Failed to connect: timed out
+[2026-05-01 12:24:55,465] ERROR: Failed to connect: timed out
+[2026-05-01 12:26:00,481] ERROR: Failed to connect: timed out
+[2026-05-01 12:29:04,731] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-01 12:29:04,751] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:29:04,762] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:29:04,767] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:29:04,768] ERROR: ❌ Failed to connect to database: ('IM002', '[IM002] [Microsoft][ODBC Driver Manager] Data source name not found and no default driver specified (0) (SQLDriverConnect)')
+[2026-05-01 12:29:04,769] INFO: ✅ Multi-threaded pipeline started
+[2026-05-01 12:29:08,920] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:43:07,134] INFO: 🚀 MQTT DataBase Ingestion Service Started
+[2026-05-01 12:43:07,184] INFO: ✅ Database connection established
+[2026-05-01 12:43:07,188] INFO: ✅ Retention event created (60 minutes)
+[2026-05-01 12:43:07,195] INFO: ✅ Multi-threaded pipeline started
+[2026-05-01 12:43:07,217] INFO: ✅ Database connection established
+[2026-05-01 12:43:07,217] INFO: ✅ Database connection established
+[2026-05-01 12:43:07,218] INFO: Ensured table exists: Coilinfo_c_frame_MQTT
+[2026-05-01 12:43:07,223] INFO: Ensured table exists: event_logs_MQTT1
+[2026-05-01 12:43:07,232] INFO: ✅ Database connection established
+[2026-05-01 12:43:07,233] INFO: Ensured table exists: event_logs_MQTT1
+[2026-05-01 12:43:07,236] INFO: Ensured table exists: Coildata_c_frame_MQTT
+[2026-05-01 12:43:09,717] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:44:14,724] ERROR: Failed to connect: timed out
+[2026-05-01 12:45:17,358] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:46:22,363] ERROR: Failed to connect: timed out
+[2026-05-01 12:47:24,552] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:48:26,882] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:49:26,885] ERROR: Failed to connect: [WinError 10065] A socket operation was attempted to an unreachable host
+[2026-05-01 12:50:30,225] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:51:35,249] ERROR: Failed to connect: timed out
+[2026-05-01 12:52:40,261] ERROR: Failed to connect: timed out
+[2026-05-01 12:53:43,612] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:54:46,862] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:55:49,661] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:56:52,912] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:57:56,199] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 12:58:59,280] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:00:02,352] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:01:05,943] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:02:08,815] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:03:12,046] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:04:14,874] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:05:17,847] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:06:20,983] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:07:26,003] ERROR: Failed to connect: timed out
+[2026-05-01 13:08:31,021] ERROR: Failed to connect: timed out
+[2026-05-01 13:09:36,035] ERROR: Failed to connect: timed out
+[2026-05-01 13:10:38,710] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:11:43,723] ERROR: Failed to connect: timed out
+[2026-05-01 13:12:48,249] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:13:53,265] ERROR: Failed to connect: timed out
+[2026-05-01 13:14:58,276] ERROR: Failed to connect: timed out
+[2026-05-01 13:16:03,294] ERROR: Failed to connect: timed out
+[2026-05-01 13:17:07,557] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:18:12,572] ERROR: Failed to connect: timed out
+[2026-05-01 13:19:17,582] ERROR: Failed to connect: timed out
+[2026-05-01 13:20:22,604] ERROR: Failed to connect: timed out
+[2026-05-01 13:21:27,614] ERROR: Failed to connect: timed out
+[2026-05-01 13:22:30,806] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:23:35,825] ERROR: Failed to connect: timed out
+[2026-05-01 13:24:40,836] ERROR: Failed to connect: timed out
+[2026-05-01 13:25:43,705] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:26:46,308] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:27:48,639] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:28:51,306] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:29:53,982] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:30:56,500] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:32:01,514] ERROR: Failed to connect: timed out
+[2026-05-01 13:33:05,984] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:34:08,503] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:35:11,204] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:36:16,210] ERROR: Failed to connect: timed out
+[2026-05-01 13:37:19,836] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:38:23,315] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:39:26,399] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:40:31,411] ERROR: Failed to connect: timed out
+[2026-05-01 13:41:34,700] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:42:37,378] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:43:42,388] ERROR: Failed to connect: timed out
+[2026-05-01 13:44:47,407] ERROR: Failed to connect: timed out
+[2026-05-01 13:45:52,430] ERROR: Failed to connect: timed out
+[2026-05-01 13:46:55,942] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:47:58,914] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:49:03,296] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:50:08,312] ERROR: Failed to connect: timed out
+[2026-05-01 13:51:11,118] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:52:14,597] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:53:17,579] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:54:20,874] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:55:25,920] ERROR: Failed to connect: timed out
+[2026-05-01 13:56:29,059] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:57:32,035] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:58:35,953] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 13:59:39,385] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:00:43,219] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:01:46,538] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:02:50,213] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:03:53,614] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:04:57,180] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:06:02,194] ERROR: Failed to connect: timed out
+[2026-05-01 14:07:07,207] ERROR: Failed to connect: timed out
+[2026-05-01 14:08:09,890] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:09:12,981] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:10:16,050] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:11:19,536] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:12:22,413] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:13:25,278] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:14:28,383] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:15:31,026] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:16:33,492] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:17:36,571] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:18:39,546] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:19:43,313] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:20:46,317] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:21:49,499] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:22:52,195] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:23:55,043] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:24:57,914] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:26:02,926] ERROR: Failed to connect: timed out
+[2026-05-01 14:27:05,510] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:28:10,520] ERROR: Failed to connect: timed out
+[2026-05-01 14:29:13,299] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:30:15,866] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:31:18,434] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:32:21,342] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:33:23,416] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:34:25,513] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:35:27,621] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:36:29,836] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:37:31,919] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:38:35,480] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:39:38,050] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:40:40,921] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:41:44,099] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:42:47,698] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:43:51,180] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:44:54,460] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:45:57,546] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:47:02,560] ERROR: Failed to connect: timed out
+[2026-05-01 14:48:05,254] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:49:08,316] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:50:11,210] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:51:13,853] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:52:16,650] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:53:19,143] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:54:24,162] ERROR: Failed to connect: timed out
+[2026-05-01 14:55:29,181] ERROR: Failed to connect: timed out
+[2026-05-01 14:56:32,905] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 14:57:37,925] ERROR: Failed to connect: timed out
+[2026-05-01 14:58:42,940] ERROR: Failed to connect: timed out
+[2026-05-01 14:59:47,950] ERROR: Failed to connect: timed out
+[2026-05-01 15:00:52,957] ERROR: Failed to connect: timed out
+[2026-05-01 15:01:56,641] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:03:01,661] ERROR: Failed to connect: timed out
+[2026-05-01 15:04:06,679] ERROR: Failed to connect: timed out
+[2026-05-01 15:05:09,747] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:06:12,285] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:07:15,697] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:08:19,150] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:09:22,950] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:10:25,774] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:11:30,791] ERROR: Failed to connect: timed out
+[2026-05-01 15:12:35,806] ERROR: Failed to connect: timed out
+[2026-05-01 15:13:40,818] ERROR: Failed to connect: timed out
+[2026-05-01 15:14:45,824] ERROR: Failed to connect: timed out
+[2026-05-01 15:15:50,842] ERROR: Failed to connect: timed out
+[2026-05-01 15:16:53,391] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:17:55,733] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:18:58,911] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:20:01,864] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:21:05,240] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:22:08,114] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:23:11,713] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:24:15,093] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:25:18,505] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:26:22,070] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:27:25,350] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:28:28,433] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:29:31,357] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:30:34,711] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:31:38,693] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:32:41,672] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:33:44,641] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:34:48,452] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:35:53,469] ERROR: Failed to connect: timed out
+[2026-05-01 15:36:56,538] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:38:01,553] ERROR: Failed to connect: timed out
+[2026-05-01 15:39:06,563] ERROR: Failed to connect: timed out
+[2026-05-01 15:40:09,665] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:41:14,677] ERROR: Failed to connect: timed out
+[2026-05-01 15:42:18,183] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:43:21,082] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:44:24,902] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:45:28,164] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:46:33,173] ERROR: Failed to connect: timed out
+[2026-05-01 15:47:36,473] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:48:39,127] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:49:44,142] ERROR: Failed to connect: timed out
+[2026-05-01 15:50:46,265] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:51:49,297] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:52:54,292] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:53:58,708] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:55:02,345] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:56:07,363] ERROR: Failed to connect: timed out
+[2026-05-01 15:57:10,341] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:58:14,333] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 15:59:17,577] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:00:20,940] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:01:25,948] ERROR: Failed to connect: timed out
+[2026-05-01 16:02:28,958] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:03:32,808] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:04:35,836] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:05:40,854] ERROR: Failed to connect: timed out
+[2026-05-01 16:06:45,871] ERROR: Failed to connect: timed out
+[2026-05-01 16:07:50,926] ERROR: Failed to connect: timed out
+[2026-05-01 16:08:53,897] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:09:58,908] ERROR: Failed to connect: timed out
+[2026-05-01 16:11:01,381] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:12:04,450] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:13:07,983] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:14:10,818] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:15:14,011] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:16:16,974] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:17:20,249] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:18:23,242] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:19:26,215] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:20:28,520] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:21:31,829] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:22:34,829] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:23:38,128] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:24:41,356] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:25:44,579] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:26:47,658] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:27:50,734] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:28:53,703] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:29:57,086] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:31:02,093] ERROR: Failed to connect: timed out
+[2026-05-01 16:32:05,593] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:33:08,253] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:34:11,186] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:35:13,764] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:36:18,780] ERROR: Failed to connect: timed out
+[2026-05-01 16:37:21,865] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:38:24,914] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:39:29,921] ERROR: Failed to connect: timed out
+[2026-05-01 16:40:34,952] ERROR: Failed to connect: timed out
+[2026-05-01 16:41:37,888] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:42:42,310] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:43:47,324] ERROR: Failed to connect: timed out
+[2026-05-01 16:44:51,038] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:45:53,952] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:46:58,957] ERROR: Failed to connect: timed out
+[2026-05-01 16:48:03,966] ERROR: Failed to connect: timed out
+[2026-05-01 16:49:08,897] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:50:11,790] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:51:16,798] ERROR: Failed to connect: timed out
+[2026-05-01 16:52:21,813] ERROR: Failed to connect: timed out
+[2026-05-01 16:53:26,831] ERROR: Failed to connect: timed out
+[2026-05-01 16:54:31,836] ERROR: Failed to connect: timed out
+[2026-05-01 16:55:36,851] ERROR: Failed to connect: timed out
+[2026-05-01 16:56:39,575] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:57:43,265] ERROR: Failed to connect: [WinError 10061] No connection could be made because the target machine actively refused it
+[2026-05-01 16:58:48,281] ERROR: Failed to connect: timed out
+[2026-05-01 16:59:53,292] ERROR: Failed to connect: timed out
+[2026-05-01 17:00:58,308] ERROR: Failed to connect: timed out
+[2026-05-01 17:02:03,326] ERROR: Failed to connect: timed out
+[2026-05-01 17:03:08,342] ERROR: Failed to connect: timed out
+[2026-05-01 17:04:13,347] ERROR: Failed to connect: timed out
+[2026-05-01 17:05:18,356] ERROR: Failed to connect: timed out
+[2026-05-01 17:06:23,365] ERROR: Failed to connect: timed out
+[2026-05-01 17:07:28,376] ERROR: Failed to connect: timed out
+[2026-05-01 17:08:33,382] ERROR: Failed to connect: timed out
+[2026-05-01 17:09:38,402] ERROR: Failed to connect: timed out
+[2026-05-01 17:10:43,416] ERROR: Failed to connect: timed out
+[2026-05-01 17:11:48,423] ERROR: Failed to connect: timed out
+[2026-05-01 17:12:53,442] ERROR: Failed to connect: timed out
+[2026-05-01 17:13:58,448] ERROR: Failed to connect: timed out
+[2026-05-01 17:15:03,550] ERROR: Failed to connect: timed out
+[2026-05-01 17:16:08,555] ERROR: Failed to connect: timed out
+[2026-05-01 17:17:13,569] ERROR: Failed to connect: timed out
+[2026-05-01 17:18:18,590] ERROR: Failed to connect: timed out
+[2026-05-01 17:19:23,611] ERROR: Failed to connect: timed out
+[2026-05-01 17:20:28,624] ERROR: Failed to connect: timed out
+[2026-05-01 17:21:33,635] ERROR: Failed to connect: timed out
+[2026-05-01 17:22:38,643] ERROR: Failed to connect: timed out
+[2026-05-01 17:23:43,660] ERROR: Failed to connect: timed out
+[2026-05-01 17:24:48,673] ERROR: Failed to connect: timed out
+[2026-05-01 17:25:53,690] ERROR: Failed to connect: timed out
+[2026-05-01 17:26:58,708] ERROR: Failed to connect: timed out
+[2026-05-01 17:28:03,721] ERROR: Failed to connect: timed out
+[2026-05-01 17:29:08,735] ERROR: Failed to connect: timed out
+[2026-05-01 17:30:13,751] ERROR: Failed to connect: timed out
+[2026-05-01 17:31:18,757] ERROR: Failed to connect: timed out
+[2026-05-01 17:32:23,765] ERROR: Failed to connect: timed out
+[2026-05-01 17:33:28,782] ERROR: Failed to connect: timed out
+[2026-05-01 21:49:14,606] ERROR: Failed to connect: timed out
+[2026-05-01 21:50:19,626] ERROR: Failed to connect: timed out
+[2026-05-01 21:51:24,641] ERROR: Failed to connect: timed out
+[2026-05-01 21:52:29,649] ERROR: Failed to connect: timed out
+[2026-05-01 21:53:34,667] ERROR: Failed to connect: timed out
+[2026-05-01 21:54:39,679] ERROR: Failed to connect: timed out
+[2026-05-01 21:55:44,692] ERROR: Failed to connect: timed out
+[2026-05-01 21:56:49,710] ERROR: Failed to connect: timed out
+[2026-05-01 21:57:54,728] ERROR: Failed to connect: timed out
+[2026-05-01 21:58:59,746] ERROR: Failed to connect: timed out
+[2026-05-01 22:00:04,758] ERROR: Failed to connect: timed out
+[2026-05-01 22:01:09,765] ERROR: Failed to connect: timed out
+[2026-05-01 22:02:14,789] ERROR: Failed to connect: timed out
+[2026-05-01 22:03:19,801] ERROR: Failed to connect: timed out
+[2026-05-01 22:04:24,809] ERROR: Failed to connect: timed out
+[2026-05-01 22:05:29,816] ERROR: Failed to connect: timed out
+[2026-05-01 22:06:34,820] ERROR: Failed to connect: timed out
+[2026-05-01 22:07:39,828] ERROR: Failed to connect: timed out
+[2026-05-01 22:08:44,841] ERROR: Failed to connect: timed out
+[2026-05-01 22:09:49,858] ERROR: Failed to connect: timed out
+[2026-05-01 22:10:54,875] ERROR: Failed to connect: timed out
+[2026-05-01 22:11:59,894] ERROR: Failed to connect: timed out
+[2026-05-01 22:13:04,911] ERROR: Failed to connect: timed out
+[2026-05-01 22:14:09,924] ERROR: Failed to connect: timed out
+[2026-05-01 22:15:14,942] ERROR: Failed to connect: timed out
+[2026-05-01 22:16:19,959] ERROR: Failed to connect: timed out
+[2026-05-01 22:17:24,976] ERROR: Failed to connect: timed out
+[2026-05-01 22:18:29,984] ERROR: Failed to connect: timed out
+[2026-05-01 22:19:35,004] ERROR: Failed to connect: timed out
+[2026-05-01 22:20:40,019] ERROR: Failed to connect: timed out
+[2026-05-01 22:21:45,037] ERROR: Failed to connect: timed out
+[2026-05-01 22:22:50,060] ERROR: Failed to connect: timed out
+[2026-05-01 22:23:55,067] ERROR: Failed to connect: timed out
+[2026-05-01 22:25:00,079] ERROR: Failed to connect: timed out
+[2026-05-01 22:26:05,088] ERROR: Failed to connect: timed out
+[2026-05-01 22:27:10,106] ERROR: Failed to connect: timed out
+[2026-05-01 22:28:15,122] ERROR: Failed to connect: timed out
+[2026-05-01 22:29:20,131] ERROR: Failed to connect: timed out
+[2026-05-01 22:30:25,135] ERROR: Failed to connect: timed out
+[2026-05-01 22:31:30,150] ERROR: Failed to connect: timed out
+[2026-05-01 22:32:35,156] ERROR: Failed to connect: timed out
+[2026-05-01 22:33:40,168] ERROR: Failed to connect: timed out
+[2026-05-01 22:34:45,185] ERROR: Failed to connect: timed out
+[2026-05-01 22:35:50,204] ERROR: Failed to connect: timed out
+[2026-05-01 22:36:55,213] ERROR: Failed to connect: timed out
+[2026-05-01 22:38:00,225] ERROR: Failed to connect: timed out
+[2026-05-01 22:39:05,243] ERROR: Failed to connect: timed out
+[2026-05-01 22:40:10,258] ERROR: Failed to connect: timed out
+[2026-05-01 22:41:15,270] ERROR: Failed to connect: timed out
+[2026-05-01 22:42:20,278] ERROR: Failed to connect: timed out
+[2026-05-01 22:43:25,284] ERROR: Failed to connect: timed out
+[2026-05-01 22:44:30,291] ERROR: Failed to connect: timed out
+[2026-05-01 22:45:35,308] ERROR: Failed to connect: timed out
+[2026-05-01 22:46:40,327] ERROR: Failed to connect: timed out
